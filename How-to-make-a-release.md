@@ -1,6 +1,6 @@
 # Mac
 You need the following files:
-...
+(to be continued)
 Run
 1. `yarn clear-build`
 2. `yarn package`
