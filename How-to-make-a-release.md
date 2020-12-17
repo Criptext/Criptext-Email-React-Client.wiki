@@ -27,6 +27,6 @@ Run
 4. `yarn release`
 5. Previous step will generate the exe files. Copy the files Criptext_${version}.exe , Criptext_latest.exe and latest.yml to setup folder.
 6. Generate criptext-setup.exe with iexpress.exe (You can access it via Windows + R). Use the Sed file in setup.
-7. cd <path to setup folder>
+7. cd [path to setup folder]
 8. Once generate it sign it with in Developer command prompt: signtool sign /f criptextinc.cer CriptextSetup.EXE as ADMIN
 9. Upload the criptext setup, and criptext exes to Amazon S3.
